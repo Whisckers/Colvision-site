@@ -145,7 +145,7 @@
       <a href="index.html#about" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">About Us &amp; Milestones</a>
       <a href="index.html#services" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Services &amp; Solutions (01–04)</a>
       <a href="index.html#projects" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Projects &amp; Clientele</a>
-      <a href="gallery.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-white bg-[#FF7A00]/20 border border-[#FF7A00]/40">Site Gallery (Sliding Showcase)</a>
+      <a href="colvision_site_gallery.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-white bg-[#FF7A00]/20 border border-[#FF7A00]/40">Site Gallery (Sliding Showcase)</a>
       <a href="index.html#team" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Our Team Portfolio</a>
       <a href="index.html#risk" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Risk &amp; Compliance</a>
       <a href="index.html#contact" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Contact Us</a>
@@ -318,7 +318,7 @@
           </div>
           <div class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
             <strong class="text-white font-display">How to Add Your Own Photos Permanently:</strong>
-            Place your images in an <code class="text-[#FF7A00] font-mono">images/</code> folder next to <code class="text-white font-mono">gallery.html</code> and set <code class="text-[#FF7A00] font-mono">imageSrc: 'images/your-photo.jpg'</code> inside the <code class="text-white font-mono">GALLERY_ITEMS</code> array in the script block. Any blank <code class="text-white font-mono">imageSrc: ''</code> automatically renders an orange/black/white placeholder slot.
+            Place your images in an <code class="text-[#FF7A00] font-mono">images/</code> folder next to <code class="text-white font-mono">colvision_site_gallery.html</code> and set <code class="text-[#FF7A00] font-mono">imageSrc: 'images/your-photo.jpg'</code> inside the <code class="text-white font-mono">GALLERY_ITEMS</code> array in the script block. Any blank <code class="text-white font-mono">imageSrc: ''</code> automatically renders an orange/black/white placeholder slot.
           </div>
         </div>
         <button type="button" onclick="copyGallerySnippet()" class="px-4 py-2.5 rounded-xl bg-[#FF7A00] hover:bg-[#EA580C] text-white text-xs font-bold shrink-0 transition-colors inline-flex items-center gap-2">
@@ -385,7 +385,7 @@
             <li><a href="index.html#about" class="hover:text-[#FF7A00] transition-colors">About Colvision (Est. 2006)</a></li>
             <li><a href="index.html#services" class="hover:text-[#FF7A00] transition-colors">Services &amp; Solutions (01–04)</a></li>
             <li><a href="index.html#projects" class="hover:text-[#FF7A00] transition-colors">Projects &amp; Clientele Ledger</a></li>
-            <li><a href="gallery.html" class="text-[#FF7A00] font-semibold">Site Gallery</a></li>
+            <li><a href="colvision_site_gallery.html" class="text-[#FF7A00] font-semibold">Site Gallery</a></li>
             <li><a href="index.html#risk" class="hover:text-[#FF7A00] transition-colors">Risk, Continuity &amp; Compliance</a></li>
           </ul>
         </div>
@@ -1130,7 +1130,7 @@
       temp.select();
       try {
         document.execCommand('copy');
-        showToast('Snippet Copied', 'Paste into GALLERY_ITEMS in gallery.html to link your image file.');
+        showToast('Snippet Copied', 'Paste into GALLERY_ITEMS in colvision_site_gallery.html to link your image file.');
       } catch (e) {
         showToast('Photo Slot Snippet', snippet);
       }
