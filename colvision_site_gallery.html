@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Gallery | COLVISION (PTY) LTD — Vision Based Technology</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    // Configure Tailwind theme tokens matching index.html
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            colvision: {
+              orange: '#FF7A00',
+              amber: '#F59E0B',
+              deep: '#EA580C',
+              black: '#0B0D10',
+              charcoal: '#14171D',
+              slate: '#1E232D',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle architectural grid and custom scrollbar accents */
+    .bg-dot-grid {
+      background-image: radial-gradient(#FF7A00 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .slide-fade {
+      animation: slideFadeIn 0.35s ease-out;
+    }
+
+    @keyframes slideFadeIn {
+      from {
+        opacity: 0.35;
+        transform: scale(1.01);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased selection:bg-[#FF7A00] selection:text-white overflow-x-hidden">
+
+  <!-- ==================== TOP UTILITY BAR ==================== -->
+  <div class="bg-[#0B0D10] text-neutral-300 border-b border-neutral-800 text-xs py-2 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-[#FF7A00]"></i>
+          Plot 2074, Block 3 Industrial, Gaborone, Botswana
+        </span>
+        <span class="hidden md:inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-shield-halved text-[#FF7A00]"></i>
+          CIPA &amp; BURS Registered (Reg: BW0000055226)
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+26772206607" class="hover:text-[#FF7A00] transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-phone text-[#FF7A00]"></i> +267 72 206 607
+        </a>
+        <span class="text-neutral-700">|</span>
+        <a href="tel:+26775456820" class="hover:text-[#FF7A00] transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-phone text-[#FF7A00]"></i> +267 75 456 820
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER & NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-[#14171D]/95 backdrop-blur-md border-b border-neutral-800 shadow-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Custom Geometric SVG Logo Mark for COLVISION -->
+        <a href="index.html#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#FF7A00] to-[#EA580C] p-0.5 shadow-lg shadow-orange-500/20 group-hover:scale-105 transition-transform">
+            <div class="w-full h-full bg-[#0B0D10] rounded-[10px] flex items-center justify-center">
+              <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M20 4L34 12V28L20 36L6 28V12L20 4Z" stroke="#FF7A00" stroke-width="2.5" stroke-linejoin="round"/>
+                <circle cx="20" cy="20" r="6.5" stroke="#FFFFFF" stroke-width="2.2"/>
+                <circle cx="20" cy="20" r="2.5" fill="#FF7A00"/>
+                <line x1="20" y1="4" x2="20" y2="10" stroke="#FF7A00" stroke-width="2"/>
+                <line x1="34" y1="20" x2="28" y2="20" stroke="#FF7A00" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="font-display font-bold text-xl tracking-wider text-white leading-none">
+              COL<span class="text-[#FF7A00]">VISION</span>
+            </div>
+            <div class="text-[10px] font-semibold tracking-[0.2em] text-neutral-400 uppercase mt-1">
+              Vision Based Technology
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden xl:flex items-center gap-1" aria-label="Main Navigation">
+          <a href="index.html#home" class="px-3.5 py-2 rounded-lg text-sm font-medium text-neutral-300 hover:text-white hover:bg-white/5 transition-all">Home</a>
+          <a href="index.html#about" class="px-3.5 py-2 rounded-lg text-sm font-medium text-neutral-300 hover:text-white hover:bg-white/5 transition-all">About Us</a>
+          <a href="index.html#services" class="px-3.5 py-2 rounded-lg text-sm font-medium text-neutral-300 hover:text-white hover:bg-white/5 transition-all">Services &amp; Solutions</a>
+          <a href="index.html#projects" class="px-3.5 py-2 rounded-lg text-sm font-medium text-neutral-300 hover:text-white hover:bg-white/5 transition-all">Projects &amp; Clientele</a>
+          <a href="colvision_site_gallery.html" aria-current="page" class="px-3.5 py-2 rounded-lg text-sm font-medium text-white bg-[#FF7A00]/15 border border-[#FF7A00]/40 transition-all">Site Gallery</a>
+          <a href="index.html#team" class="px-3.5 py-2 rounded-lg text-sm font-medium text-neutral-300 hover:text-white hover:bg-white/5 transition-all">Our Team</a>
+          <a href="index.html#risk" class="px-3.5 py-2 rounded-lg text-sm font-medium text-neutral-300 hover:text-white hover:bg-white/5 transition-all">Risk &amp; Compliance</a>
+          <a href="index.html#contact" class="px-3.5 py-2 rounded-lg text-sm font-medium text-neutral-300 hover:text-white hover:bg-white/5 transition-all">Contact Us</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="openQuoteModal('Site Gallery — Technical Survey & Quote')" class="inline-flex items-center gap-2 bg-[#FF7A00] hover:bg-[#EA580C] text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg shadow-orange-600/25 transition-all active:scale-95">
+            <i class="fa-solid fa-clipboard-check"></i>
+            <span>Request Quote / Survey</span>
+          </button>
+          <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl bg-neutral-800 text-neutral-200 hover:text-white hover:bg-neutral-700 focus:outline-none" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-[#0B0D10] border-t border-neutral-800 px-4 pt-3 pb-5 space-y-1.5">
+      <a href="index.html#home" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Home / Overview</a>
+      <a href="index.html#about" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">About Us &amp; Milestones</a>
+      <a href="index.html#services" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Services &amp; Solutions (01–04)</a>
+      <a href="index.html#projects" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Projects &amp; Clientele</a>
+      <a href="gallery.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-white bg-[#FF7A00]/20 border border-[#FF7A00]/40">Site Gallery (Sliding Showcase)</a>
+      <a href="index.html#team" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Our Team Portfolio</a>
+      <a href="index.html#risk" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Risk &amp; Compliance</a>
+      <a href="index.html#contact" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-neutral-300 hover:bg-neutral-800 hover:text-white">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- ==================== GALLERY HERO & SLIDING SHOWCASE ==================== -->
+  <section class="relative bg-[#0B0D10] text-white overflow-hidden border-b border-neutral-800 py-12 lg:py-16">
+    <div class="absolute inset-0 opacity-15 pointer-events-none bg-dot-grid"></div>
+    <div class="absolute -top-28 -right-28 w-[420px] h-[420px] rounded-full bg-[#FF7A00]/15 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Page Header Row -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#14171D] border border-[#FF7A00]/40 text-xs font-semibold tracking-wide text-[#FF7A00] uppercase mb-3">
+            <i class="fa-solid fa-camera-retro"></i>
+            <span>Colvision Field Archive • Photo Placeholder Slots</span>
+          </div>
+          <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
+            Site Installations <span class="text-[#FF7A00]">Sliding Gallery</span>
+          </h1>
+          <p class="text-sm sm:text-base text-neutral-300 mt-2 max-w-2xl">
+            Every slide and card below is ready for your site photography. Set <code class="text-[#FF7A00] font-mono text-xs bg-[#14171D] px-1.5 py-0.5 rounded">imageSrc</code> in <code class="text-[#FF7A00] font-mono text-xs bg-[#14171D] px-1.5 py-0.5 rounded">GALLERY_ITEMS</code> or test any URL/local path live right in the browser.
+          </p>
+        </div>
+
+        <!-- Quick Actions & Demo Preview Toggle -->
+        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+          <button type="button" id="demo-mode-btn" onclick="toggleDemoPreviewMode()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#14171D] hover:bg-neutral-800 text-white border border-neutral-700 hover:border-[#FF7A00] text-xs sm:text-sm font-semibold transition-all">
+            <i class="fa-solid fa-wand-magic-sparkles text-[#FF7A00]"></i>
+            <span id="demo-mode-label">Swap All Placeholders to Demo Preview</span>
+          </button>
+          <a href="index.html#projects" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#14171D] hover:bg-neutral-800 text-neutral-200 border border-neutral-800 text-xs sm:text-sm font-semibold transition-all">
+            <i class="fa-solid fa-table-list text-[#FF7A00]"></i>
+            <span>Projects Ledger</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- ==================== 1. PROMINENT SLIDING IMAGE CAROUSEL ==================== -->
+      <div class="bg-[#14171D] border-2 border-neutral-800 rounded-2xl overflow-hidden shadow-2xl">
+        <!-- Carousel Top Bar -->
+        <div class="px-4 sm:px-6 py-3.5 bg-[#0B0D10] border-b border-neutral-800 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#FF7A00]"></span>
+            <span class="text-xs font-mono uppercase tracking-wider text-neutral-300">Featured Sliding Showcase</span>
+            <span id="carousel-counter" class="px-2.5 py-0.5 rounded-md bg-[#14171D] border border-neutral-700 text-xs font-mono font-bold text-[#FF7A00]">
+              Slide 1 / 6
+            </span>
+          </div>
+
+          <!-- Auto-Slide Play/Pause + Prev/Next Controls -->
+          <div class="flex items-center gap-2">
+            <button type="button" id="autoplay-toggle-btn" onclick="toggleAutoplay()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#14171D] hover:bg-neutral-800 border border-neutral-700 text-xs font-semibold text-neutral-200 transition-colors">
+              <i id="autoplay-icon" class="fa-solid fa-pause text-[#FF7A00]"></i>
+              <span id="autoplay-label">Auto-Slide: ON</span>
+            </button>
+            <button type="button" onclick="prevSlide()" class="w-9 h-9 rounded-lg bg-[#14171D] hover:bg-[#FF7A00] border border-neutral-700 hover:border-[#FF7A00] text-white flex items-center justify-center transition-colors" aria-label="Previous slide">
+              <i class="fa-solid fa-chevron-left text-xs"></i>
+            </button>
+            <button type="button" onclick="nextSlide()" class="w-9 h-9 rounded-lg bg-[#14171D] hover:bg-[#FF7A00] border border-neutral-700 hover:border-[#FF7A00] text-white flex items-center justify-center transition-colors" aria-label="Next slide">
+              <i class="fa-solid fa-chevron-right text-xs"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Main Slide Viewport -->
+        <div id="carousel-viewport" class="relative min-h-[340px] sm:min-h-[420px] lg:min-h-[460px] bg-[#080A0D] flex items-center justify-center p-4 sm:p-8 select-none">
+          <!-- Left / Right Overlay Arrows on Desktop -->
+          <button type="button" onclick="prevSlide()" class="hidden sm:flex absolute left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#0B0D10]/85 hover:bg-[#FF7A00] border border-neutral-700 text-white items-center justify-center shadow-xl transition-all" aria-label="Previous slide">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" onclick="nextSlide()" class="hidden sm:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#0B0D10]/85 hover:bg-[#FF7A00] border border-neutral-700 text-white items-center justify-center shadow-xl transition-all" aria-label="Next slide">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+          <!-- Dynamic Slide Stage -->
+          <div id="carousel-stage" class="w-full max-w-5xl mx-auto slide-fade"></div>
+        </div>
+
+        <!-- Slide Metadata, Live URL Tester & Indicator Dots -->
+        <div class="p-5 sm:p-6 bg-[#14171D] border-t border-neutral-800 space-y-5">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="slide-category-badge" class="px-2.5 py-0.5 rounded-md bg-[#FF7A00] text-white text-[11px] font-bold uppercase tracking-wider">Category</span>
+                <span id="slide-slot-code" class="px-2.5 py-0.5 rounded-md bg-[#0B0D10] border border-neutral-700 text-[11px] font-mono text-neutral-300">images/gallery-01.jpg</span>
+              </div>
+              <h2 id="slide-title" class="font-display text-xl sm:text-2xl font-bold text-white">Slide Title</h2>
+              <p id="slide-caption" class="text-xs sm:text-sm text-neutral-300 max-w-3xl">Slide description</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+              <button type="button" onclick="openCurrentSlideLightbox()" class="px-4 py-2 rounded-xl bg-[#0B0D10] hover:bg-neutral-800 border border-neutral-700 text-xs font-semibold text-white transition-colors">
+                <i class="fa-solid fa-expand text-[#FF7A00] mr-1.5"></i> Expand Lightbox
+              </button>
+              <button type="button" id="slide-quote-btn" class="px-4 py-2 rounded-xl bg-[#FF7A00] hover:bg-[#EA580C] text-white text-xs font-bold shadow-lg shadow-orange-600/20 transition-colors">
+                Request Similar Setup →
+              </button>
+            </div>
+          </div>
+
+          <!-- Per-Slide Quick Photo Path / URL Tester -->
+          <div class="p-3.5 rounded-xl bg-[#0B0D10] border border-neutral-800 flex flex-col sm:flex-row sm:items-center gap-2.5">
+            <div class="text-xs font-semibold text-neutral-300 shrink-0 flex items-center gap-1.5">
+              <i class="fa-solid fa-image text-[#FF7A00]"></i>
+              <span>Test Photo in This Slot:</span>
+            </div>
+            <input type="text" id="slide-photo-input" placeholder="e.g. images/site-01.jpg or https://..." class="flex-1 px-3 py-2 rounded-lg bg-[#14171D] border border-neutral-700 focus:border-[#FF7A00] text-xs font-mono text-white outline-none" />
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" onclick="applySlidePhotoInput()" class="px-3.5 py-2 rounded-lg bg-[#FF7A00] hover:bg-[#EA580C] text-white text-xs font-bold transition-colors">
+                Preview Photo
+              </button>
+              <button type="button" onclick="clearCurrentSlotPhoto()" class="px-3 py-2 rounded-lg bg-neutral-800 hover:bg-neutral-700 text-neutral-300 text-xs font-semibold transition-colors">
+                Reset Slot
+              </button>
+            </div>
+          </div>
+
+          <!-- Slide Indicator Dots -->
+          <div id="carousel-dots" class="flex flex-wrap items-center justify-center gap-2 pt-1" role="tablist" aria-label="Slide indicators"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. FILTERABLE GALLERY GRID & PLACEHOLDER GUIDE ==================== -->
+  <section class="py-16 lg:py-20 bg-white border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Heading & Category Filter Tabs -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#EA580C] mb-2">
+            <span class="w-6 h-0.5 bg-[#FF7A00]"></span> Complete Photo Slot Directory
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#0B0D10]">
+            Browse Site Gallery by Division
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-600 mt-1 max-w-2xl">
+            Click any card to load it into the top sliding showcase or inspect it in full-screen lightbox view.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Gallery Category Filter">
+          <button type="button" onclick="setGalleryCategory('all')" data-cat-tab="all" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#FF7A00] text-white shadow-lg shadow-orange-600/20 transition-all">
+            All Sites (<span id="count-all">12</span>)
+          </button>
+          <button type="button" onclick="setGalleryCategory('cctv')" data-cat-tab="cctv" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-neutral-100 text-neutral-700 border border-neutral-200 hover:border-[#FF7A00] transition-all">
+            AI CCTV &amp; Control Rooms
+          </button>
+          <button type="button" onclick="setGalleryCategory('networking')" data-cat-tab="networking" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-neutral-100 text-neutral-700 border border-neutral-200 hover:border-[#FF7A00] transition-all">
+            Networking &amp; Starlink
+          </button>
+          <button type="button" onclick="setGalleryCategory('power')" data-cat-tab="power" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-neutral-100 text-neutral-700 border border-neutral-200 hover:border-[#FF7A00] transition-all">
+            Power &amp; Solar
+          </button>
+          <button type="button" onclick="setGalleryCategory('access')" data-cat-tab="access" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-neutral-100 text-neutral-700 border border-neutral-200 hover:border-[#FF7A00] transition-all">
+            Access &amp; Automation
+          </button>
+        </div>
+      </div>
+
+      <!-- Developer / Owner Quick-Add Instructions Banner -->
+      <div class="mb-8 p-5 rounded-2xl bg-[#0B0D10] text-white border border-neutral-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-[#FF7A00]/15 text-[#FF7A00] flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-code text-base"></i>
+          </div>
+          <div class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+            <strong class="text-white font-display">How to Add Your Own Photos Permanently:</strong>
+            Place your images in an <code class="text-[#FF7A00] font-mono">images/</code> folder next to <code class="text-white font-mono">gallery.html</code> and set <code class="text-[#FF7A00] font-mono">imageSrc: 'images/your-photo.jpg'</code> inside the <code class="text-white font-mono">GALLERY_ITEMS</code> array in the script block. Any blank <code class="text-white font-mono">imageSrc: ''</code> automatically renders an orange/black/white placeholder slot.
+          </div>
+        </div>
+        <button type="button" onclick="copyGallerySnippet()" class="px-4 py-2.5 rounded-xl bg-[#FF7A00] hover:bg-[#EA580C] text-white text-xs font-bold shrink-0 transition-colors inline-flex items-center gap-2">
+          <i class="fa-regular fa-copy"></i>
+          <span>Copy Array Template</span>
+        </button>
+      </div>
+
+      <!-- Gallery Cards Grid -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. CALL-TO-ACTION BAND ==================== -->
+  <section class="py-14 bg-[#0B0D10] text-white border-b border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#FF7A00]">Gaborone &amp; Countrywide Deployments</span>
+        <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">
+          Need a Similar Installation or Maintenance SLA?
+        </h3>
+        <p class="text-xs sm:text-sm text-neutral-400 mt-1 max-w-2xl">
+          Connect directly with our Gaborone engineering desk at Plot 2074, Block 3 Industrial for site assessments, hardware quotes, and ongoing support.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 shrink-0">
+        <button type="button" onclick="openQuoteModal('Site Survey Request from Gallery')" class="px-5 py-3 rounded-xl bg-[#FF7A00] hover:bg-[#EA580C] text-white text-sm font-bold shadow-lg shadow-orange-600/25 transition-all">
+          Request Quote / Survey
+        </button>
+        <a href="index.html#contact" class="px-5 py-3 rounded-xl bg-[#14171D] hover:bg-neutral-800 text-white border border-neutral-700 text-sm font-semibold transition-all">
+          Contact Details
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4-COLUMN FOOTER (MATCHING index.html) ==================== -->
+  <footer class="bg-[#0B0D10] text-neutral-300 border-t-4 border-[#FF7A00]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-[#FF7A00] text-[#0B0D10] flex items-center justify-center font-display font-bold text-xl">
+              C
+            </div>
+            <div>
+              <div class="font-display font-bold text-lg text-white tracking-wider">COL<span class="text-[#FF7A00]">VISION</span></div>
+              <div class="text-[10px] tracking-[0.18em] text-neutral-400 uppercase">Vision Based Technology</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed italic">
+            "Securing today. Connecting tomorrow. Powered by innovation built on trust."
+          </p>
+          <div class="text-xs text-neutral-500">
+            Reg No: <span class="text-neutral-300 font-mono">BW0000055226</span><br/>
+            VAT No: <span class="text-neutral-300 font-mono">C029560701114</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html#home" class="hover:text-[#FF7A00] transition-colors">Home / Overview</a></li>
+            <li><a href="index.html#about" class="hover:text-[#FF7A00] transition-colors">About Colvision (Est. 2006)</a></li>
+            <li><a href="index.html#services" class="hover:text-[#FF7A00] transition-colors">Services &amp; Solutions (01–04)</a></li>
+            <li><a href="index.html#projects" class="hover:text-[#FF7A00] transition-colors">Projects &amp; Clientele Ledger</a></li>
+            <li><a href="gallery.html" class="text-[#FF7A00] font-semibold">Site Gallery</a></li>
+            <li><a href="index.html#risk" class="hover:text-[#FF7A00] transition-colors">Risk, Continuity &amp; Compliance</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Core Solutions</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html#services" class="hover:text-[#FF7A00] transition-colors">AI CCTV, Access Control &amp; Boom Gates</a></li>
+            <li><a href="index.html#services" class="hover:text-[#FF7A00] transition-colors">Structured Cabling, Fibre &amp; Starlink</a></li>
+            <li><a href="index.html#services" class="hover:text-[#FF7A00] transition-colors">10–1000 kVA Generators &amp; UPS Backup</a></li>
+            <li><a href="index.html#services" class="hover:text-[#FF7A00] transition-colors">3-Phase Electrical, Solar &amp; AV Systems</a></li>
+            <li><button type="button" onclick="openQuoteModal('Preventative Maintenance SLA')" class="hover:text-[#FF7A00] transition-colors text-left">Multi-Year SLA &amp; Workshop Repairs</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Contact Details</h4>
+          <ul class="space-y-3 text-sm text-neutral-400">
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-location-dot text-[#FF7A00] mt-1"></i>
+              <span>Plot 2074, Block 3 Industrial,<br/>PO Box 411403 Metsef Gaborone</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-[#FF7A00]"></i>
+              <span>+267 72 206 607</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-fax text-[#FF7A00]"></i>
+              <span>Tel/Fax: +267 392 5933</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-envelope text-[#FF7A00]"></i>
+              <a href="mailto:colvisionsite@gmail.com" class="hover:text-[#FF7A00]">colvisionsite@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+        <p>© 2026 COLVISION (PTY) LTD. All Rights Reserved. Gaborone, Botswana.</p>
+        <p>Vision Based Technology • CIPA &amp; BURS Compliant</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FULLSCREEN PHOTO / PLACEHOLDER LIGHTBOX MODAL ==================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#14171D] text-white border-2 border-[#FF7A00] rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl relative">
+      <div class="px-5 py-4 bg-[#0B0D10] border-b border-neutral-800 flex items-center justify-between gap-3">
+        <div>
+          <span id="lightbox-category" class="text-[11px] font-bold uppercase tracking-widest text-[#FF7A00]">Category</span>
+          <h3 id="lightbox-title" class="font-display text-lg sm:text-xl font-bold text-white">Photo Title</h3>
+        </div>
+        <button type="button" onclick="closeLightbox()" class="w-9 h-9 rounded-xl bg-neutral-800 hover:bg-[#FF7A00] text-white flex items-center justify-center transition-colors" aria-label="Close lightbox">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="lightbox-stage" class="p-4 sm:p-6 bg-[#080A0D] flex items-center justify-center min-h-[280px] sm:min-h-[380px]"></div>
+
+      <div class="px-5 py-4 bg-[#14171D] border-t border-neutral-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <p id="lightbox-caption" class="text-xs sm:text-sm text-neutral-300"></p>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" onclick="lightboxPrev()" class="px-3 py-2 rounded-xl bg-[#0B0D10] hover:bg-neutral-800 border border-neutral-700 text-xs font-semibold text-white">
+            <i class="fa-solid fa-chevron-left mr-1"></i> Prev
+          </button>
+          <button type="button" onclick="lightboxNext()" class="px-3 py-2 rounded-xl bg-[#0B0D10] hover:bg-neutral-800 border border-neutral-700 text-xs font-semibold text-white">
+            Next <i class="fa-solid fa-chevron-right ml-1"></i>
+          </button>
+          <button type="button" id="lightbox-quote-btn" class="px-4 py-2 rounded-xl bg-[#FF7A00] hover:bg-[#EA580C] text-white text-xs font-bold">
+            Request Quote →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FAST-TRACK QUOTE / SITE SURVEY MODAL ==================== -->
+  <div id="quote-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#0B0D10] text-white border-2 border-[#FF7A00] rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <button type="button" onclick="closeQuoteModal()" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-neutral-800 hover:bg-[#FF7A00] text-white flex items-center justify-center transition-colors" aria-label="Close quote modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="text-xs font-bold uppercase tracking-widest text-[#FF7A00]">Colvision Direct Dispatch</span>
+      <h3 class="font-display text-2xl font-bold text-white mt-1">Request Quote / Site Survey</h3>
+      <p class="text-xs text-neutral-400 mt-1 mb-5">Send your site requirements directly to <strong class="text-white">colvisionsite@gmail.com</strong> or <strong class="text-white">+267 72 206 607</strong>.</p>
+
+      <form id="modal-quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-semibold text-neutral-300 mb-1">Your Name / Organization *</label>
+          <input type="text" name="name" required placeholder="Full Name or Company" class="w-full px-3.5 py-2.5 rounded-xl bg-[#14171D] border border-neutral-700 focus:border-[#FF7A00] text-sm text-white outline-none" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-neutral-300 mb-1">Phone / WhatsApp *</label>
+            <input type="tel" name="phone" required placeholder="+267 7X XXX XXX" class="w-full px-3.5 py-2.5 rounded-xl bg-[#14171D] border border-neutral-700 focus:border-[#FF7A00] text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-neutral-300 mb-1">Email</label>
+            <input type="email" name="email" placeholder="you@domain.co.bw" class="w-full px-3.5 py-2.5 rounded-xl bg-[#14171D] border border-neutral-700 focus:border-[#FF7A00] text-sm text-white outline-none" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-neutral-300 mb-1">Solution / Gallery Reference *</label>
+          <input type="text" name="service" id="quote-subject-input" required value="General Site Survey & Technical Consultation" class="w-full px-3.5 py-2.5 rounded-xl bg-[#14171D] border border-neutral-700 focus:border-[#FF7A00] text-sm text-white outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-neutral-300 mb-1">Site Location &amp; Notes *</label>
+          <textarea rows="3" name="notes" required placeholder="Specify site location and technical scope..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#14171D] border border-neutral-700 focus:border-[#FF7A00] text-sm text-white outline-none"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 px-4 rounded-xl bg-[#FF7A00] hover:bg-[#EA580C] text-white font-bold text-sm shadow-lg shadow-orange-600/25 transition-all flex items-center justify-center gap-2">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span>Prepare &amp; Send Request</span>
+        </button>
+      </form>
+
+      <div id="modal-quote-success" class="hidden rounded-2xl bg-[#14171D] border border-emerald-500/40 p-5 text-center space-y-3 mt-3">
+        <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mx-auto text-lg">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <h4 class="font-display text-lg font-bold text-white">Request Prepared</h4>
+        <p id="modal-quote-summary" class="text-xs text-neutral-300 leading-relaxed"></p>
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+          <a id="modal-quote-wa" href="#" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+            <i class="fa-brands fa-whatsapp mr-1"></i> Send via WhatsApp
+          </a>
+          <button type="button" onclick="resetQuoteModalForm()" class="px-3.5 py-2 rounded-xl bg-neutral-800 hover:bg-neutral-700 text-white text-xs font-semibold">
+            New Request
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING TOAST NOTIFICATION ==================== -->
+  <div id="toast-banner" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-[#14171D] text-white border-2 border-[#FF7A00] rounded-2xl p-4 shadow-2xl">
+    <div class="flex items-start gap-3">
+      <div class="w-8 h-8 rounded-xl bg-[#FF7A00]/20 text-[#FF7A00] flex items-center justify-center shrink-0 mt-0.5">
+        <i class="fa-solid fa-bell text-sm"></i>
+      </div>
+      <div class="flex-1 min-w-0">
+        <div id="toast-title" class="font-display font-bold text-sm text-white">Notification</div>
+        <p id="toast-message" class="text-xs text-neutral-300 mt-0.5 leading-relaxed"></p>
+      </div>
+      <button type="button" onclick="document.getElementById('toast-banner').classList.add('hidden')" class="text-neutral-400 hover:text-white p-1" aria-label="Dismiss notification">
+        <i class="fa-solid fa-xmark text-xs"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== GALLERY JAVASCRIPT LOGIC ==================== -->
+  <script>
+    /**
+     * Structured Gallery Items Array
+     * -------------------------------------------------------------------------
+     * To add your own photographs:
+     * 1. Save your photos inside an `images/` folder (e.g. `images/site-01.jpg`).
+     * 2. Set `imageSrc: "images/site-01.jpg"` on the matching item below.
+     * 3. Leave `imageSrc: ""` to show the orange, black, and white placeholder slot.
+     */
+    const GALLERY_ITEMS = [
+      {
+        id: 'slot-01',
+        photoSlot: '60 channel cctv system (Hikvision x2 Dahua x2) ',
+        placeholderTitle: 'CCTV & Control Room Wall',
+        category: 'cctv',
+        categoryLabel: 'CCTV & Control Rooms',
+        siteName: 'Grand Aria Hotel & Conference Centre',
+        location: 'Westgate, Gaborone',
+        caption: 'Multi-screen IP surveillance monitoring, NVR storage rack, and perimeter camera coverage.',
+        icon: 'fa-video',
+        aspectHint: 'Landscape 16:9 • Control Room / Camera Array',
+        imageSrc: 'grandariacctv.JPEG',
+        demoSrc: 'https://placehold.co/1200x675/0B0D10/FF7A00?text=COLVISION+AI+CCTV+%26+CONTROL+ROOM+%28SLOT+01%29'
+      },
+      {
+        id: 'slot-02',
+        photoSlot: 'images/gallery-02.jpg',
+        placeholderTitle: 'Enterprise Patch Panel & Server Rack',
+        category: 'networking',
+        categoryLabel: 'Networking & Starlink',
+        siteName: 'Commercial & Hospitality Backbone',
+        location: 'Gaborone & Countrywide',
+        caption: 'Structured Cat6/fibre patch panels, managed switches, PoE distribution, and neat rack dressing.',
+        icon: 'fa-network-wired',
+        aspectHint: 'Landscape 16:9 • Server Rack / Structured Cabling',
+        imageSrc: 'serveroom.JPEG',
+        demoSrc: 'https://placehold.co/1200x675/14171D/FFFFFF?text=STRUCTURED+NETWORK+RACK+%26+FIBRE+%28SLOT+02%29'
+      },
+      {
+        id: 'slot-03',
+        photoSlot: 'images/gallery-03.jpg',
+        placeholderTitle: 'Duples Solar Panel Project',
+        category: 'networking',
+        categoryLabel: 'Networking & Starlink',
+        siteName: 'Totram Arch & Enterprise Sites',
+        location: 'Farm, Gaborone',
+        caption: 'Farm solar panel installation project for 80 solar panels',
+        aspectHint: 'Landscape 16:9 • Roof / Mast Dish Installation',
+        imageSrc: 'duples.JPEG',
+        demoSrc: 'https://placehold.co/1200x675/0B0D10/F59E0B?text=STARLINK+CONNECTIVITY+%26+FAILOVER+%28SLOT+03%29'
+      },
+      {
+        id: 'slot-04',
+        photoSlot: 'images/gallery-04.jpg',
+        placeholderTitle: '110 kVA Generator & Power Continuity',
+        category: 'power',
+        categoryLabel: 'Power & Solar',
+        siteName: 'BURS Southern Region Stations',
+        location: 'Southern Botswana',
+        caption: 'Heavy-duty diesel generator servicing, ATS switchgear inspection, and load-bank readiness.',
+        icon: 'fa-industry',
+        aspectHint: 'Landscape 16:9 • Generator / Switchgear Bay',
+        imageSrc: 'gen.JPG',
+        demoSrc: 'https://placehold.co/1200x675/14171D/FF7A00?text=10-1000+KVA+GENERATOR+%26+POWER+%28SLOT+04%29'
+      },
+      {
+        id: 'slot-05',
+        photoSlot: 'images/gallery-05.jpg',
+        placeholderTitle: 'Bi-Directional Turnstiles & Stadium Access',
+        category: 'access',
+        categoryLabel: 'Access & Automation',
+        siteName: 'Royal Aria Stadium',
+        location: 'Tlokweng',
+        caption: 'Six bi-directional crowd turnstiles engineered for high-throughput event entry and security.',
+        icon: 'fa-torii-gate',
+        aspectHint: 'Landscape 16:9 • Turnstile Lane / Entrance',
+        imageSrc: 'turn.JPG',
+        demoSrc: 'https://placehold.co/1200x675/0B0D10/FFFFFF?text=BI-DIRECTIONAL+TURNSTILES+%26+ACCESS+%28SLOT+05%29'
+      },
+      {
+        id: 'slot-06',
+        photoSlot: 'images/gallery-06.jpg',
+        placeholderTitle: 'Biometric Access Control & Smart Doors',
+        category: 'access',
+        categoryLabel: 'Access & Automation',
+        siteName: 'Office of the Auditor General & FSG',
+        location: 'Gaborone CBD & Gaborone West',
+        caption: 'Multi-floor access controllers, biometric terminals, and automated sliding entrance doors.',
+        icon: 'fa-fingerprint',
+        aspectHint: 'Landscape 16:9 • Access Reader / Automated Door',
+        imageSrc: 'fsgdoor.JPEG',
+        demoSrc: 'https://placehold.co/1200x675/14171D/FF7A00?text=BIOMETRIC+ACCESS+%26+AUTO+DOORS+%28SLOT+06%29'
+      },
+      {
+        id: 'slot-07',
+        photoSlot: 'images/gallery-07.jpg',
+        placeholderTitle: 'Warehouse & Retail AI Camera Grid',
+        category: 'cctv',
+        categoryLabel: 'AI CCTV & Control Rooms',
+        siteName: 'MW Packaging & Famous Brands',
+        location: 'Phakalane & Countrywide',
+        caption: 'Wide-area warehouse surveillance, point-of-sale coverage, and remote multi-branch monitoring.',
+        icon: 'fa-video',
+        aspectHint: 'Landscape 4:3 / 16:9 • Warehouse / Storefront',
+        imageSrc: 'video.JPG',
+        demoSrc: 'https://placehold.co/900x600/0B0D10/FF7A00?text=WAREHOUSE+%26+RETAIL+CCTV+%28SLOT+07%29'
+      },
+      {
+        id: 'slot-08',
+        photoSlot: 'images/gallery-08.jpg',
+        placeholderTitle: 'Residential Solar CCTV & Perimeter Guard',
+        category: 'power',
+        categoryLabel: 'Power & Solar',
+        siteName: 'Extension 12 & Phakalane Estates',
+        location: 'Gaborone',
+        caption: 'Off-grid solar PV panels, battery storage, and solar-powered security cameras for residences.',
+        icon: 'fa-solar-panel',
+        aspectHint: 'Landscape 4:3 / 16:9 • Solar Array / Residential Site',
+        imageSrc: 'block10.JPEG',
+        demoSrc: 'https://placehold.co/900x600/14171D/F59E0B?text=SOLAR+POWER+%26+SOLAR+CCTV+%28SLOT+08%29'
+      },
+      {
+        id: 'slot-09',
+        photoSlot: 'images/gallery-09.jpg',
+        placeholderTitle: 'Online UPS Bank & Surge Protection',
+        category: 'power',
+        categoryLabel: 'Power & Solar',
+        siteName: 'Server Rooms & Critical Facilities',
+        location: 'Gaborone Industrial',
+        caption: '2–60 kVA online UPS systems, distribution surge arrestors, and clean power conditioning.',
+        icon: 'fa-car-battery',
+        aspectHint: 'Landscape 4:3 / 16:9 • UPS Cabinet / DB Board',
+        imageSrc: 'ups.JPG',
+        demoSrc: 'https://placehold.co/900x600/0B0D10/FFFFFF?text=ONLINE+UPS+%26+SURGE+SHIELD+%28SLOT+09%29'
+      },
+      {
+        id: 'slot-10',
+        photoSlot: 'images/gallery-10.jpg',
+        placeholderTitle: 'Boom Gates & Complex Perimeter Control',
+        category: 'access',
+        categoryLabel: 'Access & Automation',
+        siteName: 'Sarona City, Acacia Manor & Boulders Hills',
+        location: 'Gaborone',
+        caption: 'Heavy-duty boom barriers, gate motor refurbishment, and estate vehicle access management.',
+        icon: 'fa-shield-halved',
+        aspectHint: 'Landscape 4:3 / 16:9 • Boom Gate / Estate Entry',
+        imageSrc: 'boom.JPEG',
+        demoSrc: 'https://placehold.co/900x600/14171D/FF7A00?text=BOOM+GATES+%26+PERIMETER+%28SLOT+10%29'
+      },
+      {
+        id: 'slot-11',
+        photoSlot: 'images/gallery-11.jpg',
+        placeholderTitle: 'Hikvison Seminar',
+        category: 'networking',
+        categoryLabel: 'Security and Access Control',
+        siteName: 'Security and Access Control conference seminar',
+        location: 'Botswana',
+        caption: 'Covered boom gates, AI intergration security, IP and Analog, Time and Attendance Hik Connect.',
+        icon: 'fa-wifi',
+        aspectHint: 'Landscape 4:3 / 16:9 • Access Point / Network Link',
+        imageSrc: 'sem.JPEG',
+        demoSrc: 'https://placehold.co/900x600/0B0D10/F59E0B?text=ENTERPRISE+WIFI+%26+LINKS+%28SLOT+11%29'
+      },
+      {
+        id: 'slot-12',
+        photoSlot: 'images/gallery-12.jpg',
+        placeholderTitle: 'Workshop Diagnostics & Field Dispatch',
+        category: 'cctv',
+        categoryLabel: 'Telecommunications, Access Control & IT Infrastructure',
+        siteName: 'Colvision HQ & Central Workshop',
+        location: 'Plot 2074, Block 3 Industrial',
+        caption: 'Bench testing, hardware commissioning, and certified technical crew readiness in Gaborone.',
+        icon: 'fa-screwdriver-wrench',
+        aspectHint: 'Landscape 4:3 / 16:9 • Workshop / Field Crew',
+        imageSrc: 'me.JPEG',
+        demoSrc: 'https://placehold.co/900x600/14171D/FFFFFF?text=COLVISION+WORKSHOP+%26+FIELD+CREW+%28SLOT+12%29'
+      }
+    ];
+
+    let activeCategory = 'all';
+    let currentSlideIndex = 0;
+    let lightboxIndex = 0;
+    let autoplayEnabled = true;
+    let demoPreviewEnabled = false;
+    let autoplayTimer = null;
+
+    // Return items matching current category filter
+    function getFilteredItems() {
+      if (activeCategory === 'all') return GALLERY_ITEMS;
+      return GALLERY_ITEMS.filter(item => item.category === activeCategory);
+    }
+
+    // Resolve active image URL for an item (custom imageSrc > demo preview > empty placeholder)
+    function getEffectiveImageSrc(item) {
+      if (item.imageSrc && item.imageSrc.trim() !== '') {
+        return item.imageSrc.trim();
+      }
+      if (demoPreviewEnabled && item.demoSrc) {
+        return item.demoSrc;
+      }
+      return '';
+    }
+
+    // Build HTML for either a real photo or a crisp orange/black/white placeholder slot
+    function renderMediaBlock(item, sizeClass = 'h-64 sm:h-80 lg:h-96') {
+      const effectiveSrc = getEffectiveImageSrc(item);
+      if (effectiveSrc) {
+        return `
+          <div class="relative w-full ${sizeClass} rounded-xl overflow-hidden bg-[#080A0D] border border-neutral-700 flex items-center justify-center">
+            <img src="${escapeAttr(effectiveSrc)}"
+                 alt="${escapeAttr(item.placeholderTitle)}"
+                 onerror="handleImageLoadError(this, '${escapeAttr(item.id)}')"
+                 class="w-full h-full object-cover" />
+            <div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-[#0B0D10]/90 border border-neutral-700 text-[11px] font-mono text-neutral-200">
+              <i class="fa-solid fa-check-circle text-emerald-400 mr-1"></i>${escapeHtml(effectiveSrc)}
+            </div>
+          </div>
+        `;
+      }
+
+      // Default Placeholder Slot (Orange, Black, and White)
+      return `
+        <div class="relative w-full ${sizeClass} rounded-xl bg-[#0B0D10] border-2 border-dashed border-[#FF7A00]/70 hover:border-[#FF7A00] p-5 sm:p-8 flex flex-col items-center justify-center text-center transition-colors">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#FF7A00]/15 border border-[#FF7A00]/40 text-[#FF7A00] flex items-center justify-center mb-3.5 shadow-lg">
+            <i class="fa-solid ${item.icon} text-2xl sm:text-3xl"></i>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full bg-[#FF7A00] text-white text-[10px] font-bold uppercase tracking-widest mb-2">
+            Photo Placeholder Slot
+          </span>
+          <h3 class="font-display text-lg sm:text-2xl font-bold text-white">
+            ${escapeHtml(item.placeholderTitle)}
+          </h3>
+          <p class="text-xs sm:text-sm text-neutral-300 mt-1.5 max-w-xl">
+            Add your photo file at <code class="text-[#FF7A00] font-mono bg-[#14171D] px-2 py-0.5 rounded border border-neutral-700">${escapeHtml(item.photoSlot)}</code>
+          </p>
+          <div class="mt-3 flex flex-wrap items-center justify-center gap-2 text-[11px] text-neutral-400">
+            <span class="px-2.5 py-1 rounded-md bg-[#14171D] border border-neutral-800">
+              <i class="fa-solid fa-building text-[#FF7A00] mr-1"></i>${escapeHtml(item.siteName)}
+            </span>
+            <span class="px-2.5 py-1 rounded-md bg-[#14171D] border border-neutral-800">
+              <i class="fa-solid fa-crop text-[#FF7A00] mr-1"></i>${escapeHtml(item.aspectHint)}
+            </span>
+          </div>
+        </div>
+      `;
+    }
+
+    // Fallback when a custom or demo image URL fails to load
+    function handleImageLoadError(imgEl, itemId) {
+      const item = GALLERY_ITEMS.find(i => i.id === itemId);
+      if (item) {
+        item.imageSrc = '';
+      }
+      if (imgEl && imgEl.parentElement) {
+        imgEl.parentElement.outerHTML = renderMediaBlock(item || {
+          id: itemId,
+          photoSlot: 'images/photo.jpg',
+          placeholderTitle: 'Image Not Found — Placeholder Restored',
+          siteName: 'Colvision Site',
+          aspectHint: 'Check file path or URL',
+          icon: 'fa-triangle-exclamation'
+        });
+      }
+      showToast('Image Path Not Loaded', `Reverted ${item ? item.photoSlot : itemId} to placeholder view.`);
+    }
+
+    // Render active slide in the top sliding showcase
+    function renderCarousel() {
+      const items = getFilteredItems();
+      if (items.length === 0) return;
+
+      if (currentSlideIndex >= items.length) {
+        currentSlideIndex = 0;
+      }
+      if (currentSlideIndex < 0) {
+        currentSlideIndex = items.length - 1;
+      }
+
+      const item = items[currentSlideIndex];
+      const stage = document.getElementById('carousel-stage');
+      stage.classList.remove('slide-fade');
+      void stage.offsetWidth; // trigger reflow for smooth fade
+      stage.classList.add('slide-fade');
+      stage.innerHTML = renderMediaBlock(item, 'h-72 sm:h-96 lg:h-[420px]');
+
+      document.getElementById('carousel-counter').textContent = `Slide ${currentSlideIndex + 1} / ${items.length}`;
+      document.getElementById('slide-category-badge').textContent = item.categoryLabel;
+      document.getElementById('slide-slot-code').textContent = `Slot: ${item.photoSlot}`;
+      document.getElementById('slide-title').textContent = `${item.placeholderTitle} — ${item.siteName}`;
+      document.getElementById('slide-caption').textContent = `${item.caption} (${item.location})`;
+
+      const photoInput = document.getElementById('slide-photo-input');
+      if (photoInput) {
+        photoInput.value = item.imageSrc || '';
+      }
+
+      const quoteBtn = document.getElementById('slide-quote-btn');
+      if (quoteBtn) {
+        quoteBtn.onclick = () => openQuoteModal(`${item.placeholderTitle} (${item.siteName})`);
+      }
+
+      // Render indicator dots
+      const dotsContainer = document.getElementById('carousel-dots');
+      dotsContainer.innerHTML = items.map((dotItem, idx) => {
+        const active = idx === currentSlideIndex;
+        return `
+          <button type="button"
+                  onclick="goToSlide(${idx})"
+                  aria-label="Go to slide ${idx + 1}: ${escapeAttr(dotItem.placeholderTitle)}"
+                  class="${active
+                    ? 'w-8 h-2.5 rounded-full bg-[#FF7A00] transition-all'
+                    : 'w-2.5 h-2.5 rounded-full bg-neutral-600 hover:bg-neutral-400 transition-all'}">
+          </button>
+        `;
+      }).join('');
+    }
+
+    // Navigate carousel slides
+    function nextSlide() {
+      const items = getFilteredItems();
+      if (!items.length) return;
+      currentSlideIndex = (currentSlideIndex + 1) % items.length;
+      renderCarousel();
+    }
+
+    function prevSlide() {
+      const items = getFilteredItems();
+      if (!items.length) return;
+      currentSlideIndex = (currentSlideIndex - 1 + items.length) % items.length;
+      renderCarousel();
+    }
+
+    function goToSlide(index) {
+      currentSlideIndex = index;
+      renderCarousel();
+    }
+
+    // Auto-slide play / pause controls
+    function startAutoplay() {
+      stopAutoplay();
+      if (!autoplayEnabled) return;
+      autoplayTimer = setInterval(() => {
+        nextSlide();
+      }, 5000);
+    }
+
+    function stopAutoplay() {
+      if (autoplayTimer) {
+        clearInterval(autoplayTimer);
+        autoplayTimer = null;
+      }
+    }
+
+    function toggleAutoplay() {
+      autoplayEnabled = !autoplayEnabled;
+      const icon = document.getElementById('autoplay-icon');
+      const label = document.getElementById('autoplay-label');
+      if (autoplayEnabled) {
+        icon.className = 'fa-solid fa-pause text-[#FF7A00]';
+        label.textContent = 'Auto-Slide: ON';
+        startAutoplay();
+        showToast('Auto-Slide Enabled', 'Carousel advances every 5 seconds.');
+      } else {
+        icon.className = 'fa-solid fa-play text-[#FF7A00]';
+        label.textContent = 'Auto-Slide: PAUSED';
+        stopAutoplay();
+        showToast('Auto-Slide Paused', 'Use arrows or dots to browse slides manually.');
+      }
+    }
+
+    // Toggle demo placeholder images on/off so user can preview sliding photos anytime
+    function toggleDemoPreviewMode() {
+      demoPreviewEnabled = !demoPreviewEnabled;
+      const label = document.getElementById('demo-mode-label');
+      if (demoPreviewEnabled) {
+        label.textContent = 'Restore Blank Placeholder Slots';
+        showToast('Demo Preview Active', 'Showing sample preview banners; set imageSrc for your real site photos.');
+      } else {
+        label.textContent = 'Swap All Placeholders to Demo Preview';
+        showToast('Placeholder Slots Restored', 'Showing clean placeholder slots ready for your photos.');
+      }
+      renderCarousel();
+      renderGalleryGrid();
+    }
+
+    // Apply a custom URL or local file path to the currently active slide
+    function applySlidePhotoInput() {
+      const items = getFilteredItems();
+      if (!items.length) return;
+      const current = items[currentSlideIndex];
+      const input = document.getElementById('slide-photo-input');
+      const val = (input.value || '').trim();
+      current.imageSrc = val;
+      renderCarousel();
+      renderGalleryGrid();
+      showToast(
+        val ? 'Photo Applied to Slide' : 'Slot Cleared',
+        val ? `${current.photoSlot} preview updated with "${val}".` : `${current.photoSlot} reset to placeholder.`
+      );
+    }
+
+    // Clear custom imageSrc on the active slide
+    function clearCurrentSlotPhoto() {
+      const items = getFilteredItems();
+      if (!items.length) return;
+      const current = items[currentSlideIndex];
+      current.imageSrc = '';
+      renderCarousel();
+      renderGalleryGrid();
+      showToast('Placeholder Restored', `${current.photoSlot} is back in placeholder mode.`);
+    }
+
+    // Render gallery cards grid below the main slider
+    function renderGalleryGrid() {
+      const items = getFilteredItems();
+      const grid = document.getElementById('gallery-grid');
+
+      grid.innerHTML = items.map((item, idx) => {
+        const hasCustomOrDemo = Boolean(getEffectiveImageSrc(item));
+        const statusPill = item.imageSrc
+          ? `<span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-700 border border-emerald-300 text-[10px] font-bold uppercase">Custom Photo Set</span>`
+          : hasCustomOrDemo
+            ? `<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 border border-amber-300 text-[10px] font-bold uppercase">Demo Preview</span>`
+            : `<span class="px-2 py-0.5 rounded bg-orange-50 text-[#EA580C] border border-orange-200 text-[10px] font-bold uppercase">Placeholder Ready</span>`;
+
+        return `
+          <article class="bg-[#0B0D10] text-white rounded-2xl border-2 border-neutral-800 hover:border-[#FF7A00] overflow-hidden shadow-lg transition-all flex flex-col justify-between group">
+            <div>
+              <div class="p-3.5 pb-0">
+                ${renderMediaBlock(item, 'h-48 sm:h-52')}
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">${escapeHtml(item.categoryLabel)}</span>
+                  ${statusPill}
+                </div>
+                <h3 class="font-display text-lg font-bold text-white group-hover:text-[#FF7A00] transition-colors">
+                  ${escapeHtml(item.placeholderTitle)}
+                </h3>
+                <p class="text-xs text-neutral-400 mt-1">
+                  <strong class="text-neutral-200">${escapeHtml(item.siteName)}</strong> • ${escapeHtml(item.location)}
+                </p>
+                <p class="text-xs text-neutral-300 mt-2.5 leading-relaxed">
+                  ${escapeHtml(item.caption)}
+                </p>
+                <div class="mt-3 text-[11px] font-mono text-neutral-400 bg-[#14171D] px-2.5 py-1.5 rounded-lg border border-neutral-800 truncate">
+                  Slot: <span class="text-[#FF7A00]">${escapeHtml(item.photoSlot)}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-5 py-3.5 bg-[#14171D] border-t border-neutral-800 flex items-center justify-between gap-2">
+              <button type="button" onclick="selectCardIntoSlider(${idx})" class="text-xs font-semibold text-white hover:text-[#FF7A00] transition-colors inline-flex items-center gap-1.5">
+                <i class="fa-solid fa-play-circle text-[#FF7A00]"></i>
+                <span>Load in Slider</span>
+              </button>
+              <button type="button" onclick="openLightboxByIndex(${idx})" class="px-3 py-1.5 rounded-lg bg-[#0B0D10] hover:bg-[#FF7A00] border border-neutral-700 text-xs font-semibold text-white transition-colors">
+                <i class="fa-solid fa-expand mr-1"></i> View
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Switch active category tab and refresh slider + grid
+    function setGalleryCategory(category) {
+      activeCategory = category;
+      currentSlideIndex = 0;
+
+      document.querySelectorAll('.cat-tab').forEach(btn => {
+        const isSelected = btn.getAttribute('data-cat-tab') === category;
+        btn.className = isSelected
+          ? 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#FF7A00] text-white shadow-lg shadow-orange-600/20 transition-all'
+          : 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-neutral-100 text-neutral-700 border border-neutral-200 hover:border-[#FF7A00] transition-all';
+      });
+
+      renderCarousel();
+      renderGalleryGrid();
+    }
+
+    // Jump to a card's slide in the top carousel and scroll smoothly to it
+    function selectCardIntoSlider(index) {
+      currentSlideIndex = index;
+      renderCarousel();
+      document.getElementById('carousel-viewport').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // Lightbox controls
+    function openCurrentSlideLightbox() {
+      openLightboxByIndex(currentSlideIndex);
+    }
+
+    function openLightboxByIndex(index) {
+      const items = getFilteredItems();
+      if (!items.length) return;
+      lightboxIndex = index;
+      const item = items[lightboxIndex];
+
+      document.getElementById('lightbox-category').textContent = `${item.categoryLabel} • ${item.photoSlot}`;
+      document.getElementById('lightbox-title').textContent = `${item.placeholderTitle} — ${item.siteName}`;
+      document.getElementById('lightbox-caption').textContent = `${item.caption} (${item.location})`;
+      document.getElementById('lightbox-stage').innerHTML = renderMediaBlock(item, 'w-full h-64 sm:h-96');
+      document.getElementById('lightbox-quote-btn').onclick = () => {
+        closeLightbox();
+        openQuoteModal(`${item.placeholderTitle} (${item.siteName})`);
+      };
+
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function lightboxNext() {
+      const items = getFilteredItems();
+      if (!items.length) return;
+      lightboxIndex = (lightboxIndex + 1) % items.length;
+      openLightboxByIndex(lightboxIndex);
+    }
+
+    function lightboxPrev() {
+      const items = getFilteredItems();
+      if (!items.length) return;
+      lightboxIndex = (lightboxIndex - 1 + items.length) % items.length;
+      openLightboxByIndex(lightboxIndex);
+    }
+
+    // Quote modal helpers
+    function openQuoteModal(subject = 'General Site Survey & Technical Consultation') {
+      resetQuoteModalForm();
+      document.getElementById('quote-subject-input').value = subject;
+      const modal = document.getElementById('quote-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQuoteModal() {
+      const modal = document.getElementById('quote-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function resetQuoteModalForm() {
+      const form = document.getElementById('modal-quote-form');
+      const success = document.getElementById('modal-quote-success');
+      if (form) {
+        form.reset();
+        form.classList.remove('hidden');
+      }
+      if (success) success.classList.add('hidden');
+    }
+
+    function handleQuoteSubmit(event) {
+      event.preventDefault();
+      const form = event.target;
+      const data = new FormData(form);
+      const name = (data.get('name') || '').trim();
+      const phone = (data.get('phone') || '').trim();
+      const email = (data.get('email') || '').trim();
+      const service = (data.get('service') || '').trim();
+      const notes = (data.get('notes') || '').trim();
+
+      const message = [
+        '*COLVISION GALLERY INQUIRY*',
+        `• *Client:* ${name}`,
+        `• *Phone:* ${phone}`,
+        email ? `• *Email:* ${email}` : null,
+        `• *Topic:* ${service}`,
+        `• *Notes:* ${notes}`
+      ].filter(Boolean).join('\n');
+
+      document.getElementById('modal-quote-wa').href = `https://wa.me/26772206607?text=${encodeURIComponent(message)}`;
+      document.getElementById('modal-quote-summary').textContent = `Prepared for ${name} (${service}). Send via WhatsApp or email colvisionsite@gmail.com.`;
+      form.classList.add('hidden');
+      document.getElementById('modal-quote-success').classList.remove('hidden');
+      showToast('Request Prepared', 'Ready to send via WhatsApp or contact Colvision Gaborone.');
+    }
+
+    // Copy snippet showing how to add imageSrc paths to GALLERY_ITEMS
+    function copyGallerySnippet() {
+      const snippet = `{\n  id: 'slot-01',\n  photoSlot: 'images/gallery-01.jpg',\n  placeholderTitle: 'AI CCTV & Control Room Wall',\n  imageSrc: 'images/gallery-01.jpg' // <-- Add your photo path here\n}`;
+      const temp = document.createElement('textarea');
+      temp.value = snippet;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast('Snippet Copied', 'Paste into GALLERY_ITEMS in gallery.html to link your image file.');
+      } catch (e) {
+        showToast('Photo Slot Snippet', snippet);
+      }
+      document.body.removeChild(temp);
+    }
+
+    // Toggle mobile navigation drawer
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // Show toast notification
+    let toastTimer = null;
+    function showToast(title, message) {
+      const banner = document.getElementById('toast-banner');
+      document.getElementById('toast-title').textContent = title || '';
+      document.getElementById('toast-message').textContent = message || '';
+      banner.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 4500);
+    }
+
+    // HTML & attribute escaping helpers
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function escapeAttr(str) {
+      return String(str || '').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    // Keyboard navigation for slides & modals
+    document.addEventListener('keydown', (e) => {
+      const lightboxOpen = !document.getElementById('lightbox-modal').classList.contains('hidden');
+      if (lightboxOpen) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') lightboxNext();
+        if (e.key === 'ArrowLeft') lightboxPrev();
+        return;
+      }
+      if (e.key === 'Escape') {
+        closeQuoteModal();
+      }
+    });
+
+    // Initialize gallery on DOM ready
+    document.addEventListener('DOMContentLoaded', () => {
+      const countAll = document.getElementById('count-all');
+      if (countAll) countAll.textContent = GALLERY_ITEMS.length;
+      renderCarousel();
+      renderGalleryGrid();
+      startAutoplay();
+    });
+  </script>
+</body>
+</html>
